@@ -1,0 +1,5 @@
+.env
+Pipfile
+Pipfile.lock
+db1/
+db2/
